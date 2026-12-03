@@ -6,7 +6,7 @@
 
 # RenderHub DCTLs - DaVinci Resolve Studio Color Grading Tools
 
-> 🌟🌟🌟 **Season Greetings:** December Release will include **ALL** of my DCTLs including **RH DRT**, **RH Petal Hue Sat Den MT**, and **RH Hue Bender**. 🌟🌟🌟
+> 🌟 **December 2026 Release:** Now includes **ALL 10 RenderHub DCTLs** — including **RH DRT**, **RH Petal Hue Sat Den MT**, **RH Hue Bender**, and **RH Color Bracket**! Expiry is at Dec 31 2026. For the full version visit [RenderHub website](https://renderhub.in) 🌟
 
 ---
 
@@ -64,13 +64,13 @@
       <a href="https://renderhub.in/products/rh-hue-bender">
         <img src="assets/RH-Hue-Bender.png" alt="RH Hue Bender" width="160" />
       </a><br />
-      <sub><strong>RH Hue Bender</strong><br /><em>(Coming Dec 2026)</em></sub>
+      <sub><strong>RH Hue Bender</strong></sub>
     </td>
     <td align="center" width="20%">
       <a href="https://renderhub.in/products/rh-petal-huesatden-mt">
         <img src="assets/RH-Petal-HueSatDen-MT.png" alt="RH Petal Hue Sat Den MT" width="160" />
       </a><br />
-      <sub><strong>RH Petal Hue Sat Den MT</strong><br /><em>(Coming Dec 2026)</em></sub>
+      <sub><strong>RH Petal Hue Sat Den MT</strong></sub>
     </td>
     <td align="center" width="20%">
       <a href="https://renderhub.in/products/rh-subtractive-mixer">
@@ -88,7 +88,7 @@
       <a href="https://renderhub.in/rh-drt">
         <img src="assets/RH-DRT.png" alt="RH DRT" width="160" />
       </a><br />
-      <sub><strong>RH DRT</strong><br /><em>(Coming Dec 2026)</em></sub>
+      <sub><strong>RH DRT</strong></sub>
     </td>
   </tr>
 </table>
@@ -100,12 +100,12 @@
 - **[RH End Tones Sculptor](https://renderhub.in/products/rh-end-tones-sculptor)** — *Finesse Highlights & Shadows.* Independent RGB balance, saturation, and hue rotation for shadows and highlights without touching midtones, complete with zone masks and a live tone-curve overlay.
 - **[RH Hue Compressor](https://renderhub.in/products/rh-hue-compressor)** — *Pure Hue or a Magical hue number, you choose.* Compresses stray hues proportionally toward custom target angles in a polar chromaticity model with per-vector center offset and range controls.
 - **[RH Hybrid Dye Engine](https://renderhub.in/products/rh-hybrid-dye-engine)** — *Quick fire DCTL for Digital and Film looks alike.* Density-dependent crossfade fusing spectral film dye simulation (multi-layer emulsion, DIR couplers, halation, silver retention) with a clean additive digital tone curve.
-- **[RH Contrast Shaper](https://renderhub.in/products/rh-contrast-shaper)** *(formerly RH MidControl)* — *Photometric Exposure & C2 Pivoted Contrast Engine.* Adjust photometric DI exposure in stops, pivot Linear or C2 S-Curve contrast around any user-definable Mid Point, and sculpt toe/shoulder roll-off with Luma Only mode.
-- **[RH Hue Bender](https://renderhub.in/products/rh-hue-bender)** *(Coming Dec 2026)* — *Control the Low, Mid & High hues with precision.* Directional hue sculpting across 6 hue vectors and 3 tonal zones in customized HRO space (Fixed & Native models) with zone softness and a built-in palette visualizer.
-- **[RH Petal Hue Sat Den MT](https://renderhub.in/products/rh-petal-huesatden-mt)** *(Coming Dec 2026)* — *Proprietary Color Model for accurate Look Development.* Six-vector hue, saturation, and density sculpting built on the Petal Color Model with Mock Theta Basis Weights for independent vector width and asymmetry (Deviation).
+- **[RH Contrast Shaper](https://renderhub.in/products/rh-contrast-shaper)** *(formerly RH MidControl — included as `RH_MidControl.dctle` in the December 2026 bundle)* — *Photometric Exposure & C2 Pivoted Contrast Engine.* Adjust photometric DI exposure in stops, pivot Linear or C2 S-Curve contrast around any user-definable Mid Point, and sculpt toe/shoulder roll-off with Luma Only mode.
+- **[RH Hue Bender](https://renderhub.in/products/rh-hue-bender)** — *Control the Low, Mid & High hues with precision.* Directional hue sculpting across 6 hue vectors and 3 tonal zones in customized HRO space (Fixed & Native models) with zone softness and a built-in palette visualizer.
+- **[RH Petal Hue Sat Den MT](https://renderhub.in/products/rh-petal-huesatden-mt)** — *Proprietary Color Model for accurate Look Development.* Six-vector hue, saturation, and density sculpting built on the Petal Color Model with Mock Theta Basis Weights for independent vector width and asymmetry (Deviation).
 - **[RH Subtractive Mixer](https://renderhub.in/products/rh-subtractive-mixer)** — *Achieve Colors with Cinematic Density.* True subtractive color mixing in physical dye density space with 6 pure-hue shifts, Subtractive Saturation, Lock Luminance, and Shift Sensitivity.
 - **[RH Color Bracket](https://renderhub.in/products/rh-color-bracket)** — *Fastest way to qualify and modify colors.* Surgical geometric hue bracketing without noisy qualifiers, offering asymmetric width, outer softness, density, saturation, and uniform hue forcing.
-- **[RH DRT](https://renderhub.in/rh-drt)** *(Coming Dec 2026)* — *Photochemical pipeline inside a DCTL.* Display Rendering Transform (DRT) delivering filmic density and photochemical color rendering for DaVinci Resolve Studio.
+- **[RH DRT](https://renderhub.in/rh-drt)** — *Photochemical pipeline inside a DCTL.* Display Rendering Transform (DRT) delivering filmic density and photochemical color rendering for DaVinci Resolve Studio.
 
 </details>
 
@@ -224,6 +224,25 @@ Full usage documentation, control references, and workflow guidance are availabl
 ## 📈 Development Status
 
 This repository is under active development. Tools may evolve, controls may change, and behaviour may be refined. There is no fixed roadmap or timeline. Feedback is welcome, but implementation decisions remain scoped intentionally. I wish to keep these tools free forever — if you find them useful, please [consider supporting development with a donation](https://renderhub.in/donate). It greatly helps fund ongoing development.
+
+---
+
+## ❓ FAQ
+
+### Do the DCTLs have an expiry date?
+Yes. Developing and researching these color-science tools requires significant time and investment. Starting **January 2027**, GitHub release bundles will include a **3-month validity window** before expiring. Versions purchased directly from [**renderhub.in**](https://renderhub.in) have **no expiry date** and directly support continued development.
+
+### Can these run on the Free version of DaVinci Resolve?
+No. Native DCTL support requires **DaVinci Resolve Studio** (the paid version) with **GPU processing** enabled.
+
+### Are DCTLs the same as LUTs?
+No. A LUT is a static mathematical lookup table that interpolates fixed input-to-output values. DCTLs execute real-time, GPU-accelerated code directly on your image data—allowing much more sophisticated, dynamic operations (such as adaptive tonal zoning, physical dye modeling, and custom color-space math) without LUT quantization or gamut clipping.
+
+### What color space do these tools expect?
+All tools assume **scene-referred input in DaVinci Wide Gamut / Intermediate (DWG/DI)** (or a similar wide-gamut log space) with proper color management upstream. The exception is **RH DRT**, which is a Display Rendering Transform that maps your working color space to your display space at the end of the pipeline.
+
+### Why aren't the DCTLs showing up in DaVinci Resolve?
+Confirm that the `.dctle` files are placed inside Resolve's `LUT/RenderHub/` folder (using **DaVinci Resolve Studio**, not the Free edition) and **restart DaVinci Resolve** so it rescans your LUT directory. They will appear in the Color Page under **Effects › DCTL**.
 
 ---
 
