@@ -141,10 +141,22 @@ These are not presets, LUT packs, or one-click film looks.
 
 ## 💿 Installation
 
-*Note: Native DCTL support requires **DaVinci Resolve Studio** (the paid version).*
-*You can try using the installers in the 'installer' folder. If that does not work, follow the instructions below.*
+*Note: Native DCTL support requires **DaVinci Resolve Studio** (the paid version) with GPU processing enabled.*
 
-### How to install DCTLs in DaVinci Resolve Studio
+### 🚀 Default Method: Install via RH DCTL Manager (Workflow Integration Plugin)
+The **RH DCTL Manager** plugin is the unified, recommended way to install, update, and manage all RenderHub DCTLs directly inside DaVinci Resolve Studio.
+
+1. Download the **RH DCTL Manager** installer for your OS from [**Latest Releases**](https://github.com/Senthil360/RenderHub-DCTLs/releases/latest) or follow the [**RenderHub DCTL Setup Guide**](https://renderhub.in/docs/renderhub-dctl-setup-guide).
+2. Run the installer (`RHDctlManager_Installer_Win.exe` on Windows or `RHDctlManager_Installer_Mac.pkg` on macOS).
+3. Open **DaVinci Resolve Studio** and launch **Workspace › Workflow Integration › RH DCTL Manager**.
+4. **Sign Up** (or **Log In**) with your email inside the plugin to access your tools:
+   - **GitHub (Free) Versions:** Displays your release expiry date directly inside the plugin (releases from **January 2027** onward carry a **3-month** validity window). Includes ongoing development, with **no exclusive support or maintenance** — click **Buy Pro** anytime to upgrade.
+   - **Pro (Purchased) Versions:** Lifetime access with **no expiry date**, automatic SHA-256 verification, and **dedicated support & maintenance**.
+
+<details>
+<summary><strong>🛠️ Manual Installation (Legacy / Advanced)</strong> <em>(Click to expand)</em></summary>
+
+### How to install DCTLs manually in DaVinci Resolve Studio
 
 ```mermaid
 flowchart TD
@@ -191,6 +203,8 @@ If you prefer to copy the files manually, the default directories are:
 C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\LUT\
 ```
 
+</details>
+
 ### 🎬 Video Guide on Installation
 <a href="https://youtu.be/gxFVYyTGwoM">
   <img src="https://img.youtube.com/vi/gxFVYyTGwoM/maxresdefault.jpg" alt="Watch Video Guide on Installation" width="480" />
@@ -223,14 +237,20 @@ Full usage documentation, control references, and workflow guidance are availabl
 
 ## 📈 Development Status
 
-This repository is under active development. Tools may evolve, controls may change, and behaviour may be refined. There is no fixed roadmap or timeline. Feedback is welcome, but implementation decisions remain scoped intentionally. I wish to keep these tools free forever — if you find them useful, please [consider supporting development with a donation](https://renderhub.in/donate). It greatly helps fund ongoing development.
+This repository is under active development. Tools may evolve, controls may change, and behaviour may be refined. There is no fixed roadmap or timeline. Feedback is welcome, but implementation decisions remain scoped intentionally. While development continues on all tools, **exclusive support and maintenance are available only for Pro (paid) versions** purchased on [**renderhub.in**](https://renderhub.in). You can also [support development with a donation](https://renderhub.in/donate).
 
 ---
 
 ## ❓ FAQ
 
+### How should I install and manage RenderHub DCTLs?
+Use the **RH DCTL Manager** Workflow Integration Plugin inside DaVinci Resolve Studio (**Workspace › Workflow Integration › RH DCTL Manager**). Sign up or log in with your email directly inside the plugin to install tools, check whether a local DCTL is a **GitHub Free** or **Pro (Owned)** build, view release expiry dates, and upgrade anytime.
+
 ### Do the DCTLs have an expiry date?
-Yes. Developing and researching these color-science tools requires significant time and investment. Starting **January 2027**, GitHub release bundles will include a **3-month validity window** before expiring. Versions purchased directly from [**renderhub.in**](https://renderhub.in) have **no expiry date** and directly support continued development.
+Yes. Developing and researching these color-science tools requires significant time and investment. Starting **January 2027**, GitHub release bundles will include a **3-month validity window** before expiring (displayed inside **RH DCTL Manager** via the release JSON). Versions purchased directly from [**renderhub.in**](https://renderhub.in) have **no expiry date** and include exclusive support and maintenance.
+
+### Do GitHub (Free) versions receive support and maintenance?
+Development on the suite is ongoing, but **exclusive support and maintenance are only available for paid Pro versions** purchased through [**renderhub.in**](https://renderhub.in). Free GitHub users can click **Buy Pro** inside **RH DCTL Manager** at any time to upgrade.
 
 ### Can these run on the Free version of DaVinci Resolve?
 No. Native DCTL support requires **DaVinci Resolve Studio** (the paid version) with **GPU processing** enabled.
@@ -242,7 +262,7 @@ No. A LUT is a static mathematical lookup table that interpolates fixed input-to
 All tools assume **scene-referred input in DaVinci Wide Gamut / Intermediate (DWG/DI)** (or a similar wide-gamut log space) with proper color management upstream. The exception is **RH DRT**, which is a Display Rendering Transform that maps your working color space to your display space at the end of the pipeline.
 
 ### Why aren't the DCTLs showing up in DaVinci Resolve?
-Confirm that the `.dctle` files are placed inside Resolve's `LUT/RenderHub/` folder (using **DaVinci Resolve Studio**, not the Free edition) and **restart DaVinci Resolve** so it rescans your LUT directory. They will appear in the Color Page under **Effects › DCTL**.
+If you installed via **RH DCTL Manager**, check the **My Library** tab to confirm installation status and ensure you are running **DaVinci Resolve Studio** (not the Free edition). For manual installs, verify the `.dctle` files are in `LUT/RenderHub/` and **restart DaVinci Resolve** so it rescans your LUT directory. They will appear in the Color Page under **Effects › DCTL**.
 
 ---
 
