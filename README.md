@@ -146,8 +146,8 @@ These are not presets, LUT packs, or one-click film looks.
 ### 🚀 Default Method: Install via RH DCTL Manager (Workflow Integration Plugin)
 The **RH DCTL Manager** plugin is the unified, recommended way to install, update, and manage all RenderHub DCTLs directly inside DaVinci Resolve Studio.
 
-1. Download the **RH DCTL Manager** installer for your OS from [**Latest Releases**](https://github.com/Senthil360/RenderHub-DCTLs/releases/latest) or follow the [**RenderHub DCTL Setup Guide**](https://renderhub.in/docs/renderhub-dctl-setup-guide).
-2. Run the installer (`RHDctlManager_Installer_Win.exe` on Windows or `RHDctlManager_Installer_Mac.pkg` on macOS).
+1. Download the **RH DCTL Manager** installer for your OS from [**Latest Releases**](https://github.com/Senthil360/RenderHub-DCTLs/releases/latest) (`RHDctlManager_Installer_Win.zip` for Windows or `RHDctlManager_Installer_Mac.zip` for macOS) or follow the [**RenderHub DCTL Setup Guide**](https://renderhub.in/docs/renderhub-dctl-setup-guide).
+2. Extract the archive and run the installer (`.exe` on Windows or `.pkg` on macOS).
 3. Open **DaVinci Resolve Studio** and launch **Workspace › Workflow Integration › RH DCTL Manager**.
 4. **Sign Up** (or **Log In**) with your email inside the plugin to access your tools:
    - **GitHub (Free) Versions:** Displays your release expiry date directly inside the plugin (releases from **January 2027** onward carry a **3-month** validity window). Includes ongoing development, with **no exclusive support or maintenance** — click **Buy Pro** anytime to upgrade.
