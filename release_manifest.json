@@ -1,7 +1,7 @@
 {
-  "tag_name": "December-2026-Bundle",
-  "release_title": "Release December 2026 Bundle",
-  "release_date": "2026-12-31",
-  "expiry": null,
+  "tag_name": "December-2026-Bundle-2",
+  "release_title": "Release December 2026 Bundle 2",
+  "release_date": "2026-12-16",
+  "expiry": "2027-03-31",
   "expiry_policy": "GitHub releases starting January 2027 carry a 3-month validity window; Pro licenses on renderhub.in never expire."
 }
