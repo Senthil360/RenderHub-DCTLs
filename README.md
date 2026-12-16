@@ -151,7 +151,7 @@ The **RH DCTL Manager** plugin is the unified, recommended way to install, updat
 3. Open **DaVinci Resolve Studio** and launch **Workspace › Workflow Integration › RH DCTL Manager**.
 4. **Sign Up** (or **Log In**) with your email inside the plugin to access your tools:
    - **GitHub (Free) Versions:** Displays your release expiry date directly inside the plugin (releases from **January 2027** onward carry a **3-month** validity window). Includes ongoing development, with **no exclusive support or maintenance** — click **Buy Pro** anytime to upgrade.
-   - **Pro (Purchased) Versions:** Lifetime access with **no expiry date**, automatic SHA-256 verification, and **dedicated support & maintenance**.
+   - **Pro (Purchased) Versions:** Lifetime access with **no expiry date**, automatic verification, and **dedicated support & maintenance**.
 
 <details>
 <summary><strong>🛠️ Manual Installation (Legacy / Advanced)</strong> <em>(Click to expand)</em></summary>
